@@ -1,0 +1,9 @@
+node_modules/
+playwright-report/
+test-results/*
+!test-results/.gitkeep
+blob-report/
+.env
+.env.*
+.auth/
+*.log

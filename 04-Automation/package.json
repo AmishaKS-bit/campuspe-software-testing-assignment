@@ -1,0 +1,15 @@
+{
+  "name": "campuspe-automation",
+  "version": "1.0.0",
+  "description": "CampusPe Playwright automation tests (Software Testing Internship Assignment)",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:list": "playwright test --list",
+    "test:report": "playwright show-report"
+  },
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "^1.65.2"
+  }
+}
